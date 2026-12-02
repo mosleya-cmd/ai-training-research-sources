@@ -9,11 +9,11 @@
 <style>
 :root { --red: #A51417; --dark: #2B2B2B; --gray: #5E5E5E; --band: #F6EDED; --line: #D9C4C4; --link: #0B5394; --bg: #FFFFFF; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--dark); font: 16px/1.5 Arial, Helvetica, sans-serif; }
+html { -webkit-text-size-adjust: 100%; } body { overflow-wrap: anywhere; margin: 0; background: var(--bg); color: var(--dark); font: 16px/1.5 Arial, Helvetica, sans-serif; }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 header { border-bottom: 3px solid var(--red); padding: 18px 0 10px; }
 header .wrap { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-header img { height: 30px; width: auto; display: block; }
+header img { height: 30px; width: auto; max-width: 100%; display: block; }
 header .unit { color: var(--gray); font-size: 14px; }
 h1 { font-family: Cambria, Caladea, Georgia, serif; color: var(--red); font-size: 28px; line-height: 1.2; margin: 24px 0 6px; }
 h2 { font-family: Cambria, Caladea, Georgia, serif; color: var(--red); font-size: 20px; margin: 28px 0 8px; }
@@ -52,7 +52,7 @@ footer a { color: var(--link); }
 <li>
   <p class="pub">Boston Consulting Group &middot; June 26, 2025</p>
   <a class="title" href="https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain">AI at Work 2025: Momentum Builds, but Gaps Remain</a>
-  <ul class="used"><li>Regular use is sharply higher with at least five hours of training and access to in-person training and coaching</li><li>Only one-third of employees say they have been properly trained</li></ul>
+  <ul class="used"><li>Regular use is sharply higher with at least five hours of training and access to in-person training and coaching</li><li>Only one-third of employees say they have been properly trained</li><li>Only one-third of employees understand how AI agents work</li></ul>
 </li>
 <li>
   <p class="pub">Gallup &middot; November 8, 2025</p>
